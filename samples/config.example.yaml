@@ -1,0 +1,34 @@
+# eve_monitor example configuration.
+
+rules:
+  frequency:
+    enabled: true
+    window_seconds: 60
+    max_events: 100        # >100 events from one src_ip in 60s -> alert
+
+  suspicious_tlds:
+    list:
+      - tk
+      - top
+      - xyz
+      - zip
+      - mov
+
+  bad_ports:
+    list:
+      - 4444      # metasploit default
+      - 1337
+      - 31337
+      - 6667      # IRC (C2)
+
+alerting:
+  console: true
+
+  file:
+    enabled: true
+    path: alerts.log
+
+  webhook:
+    enabled: false
+    url: "https://hooks.slack.com/services/XXX/YYY/ZZZ"
+    format: slack     # slack | discord

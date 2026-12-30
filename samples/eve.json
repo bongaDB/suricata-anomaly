@@ -1,0 +1,11 @@
+{"timestamp":"2026-12-31T10:00:01.000000+0000","event_type":"alert","src_ip":"10.0.0.5","dest_ip":"93.184.216.34","src_port":51514,"dest_port":80,"proto":"TCP","alert":{"signature":"ET POLICY curl User-Agent","category":"Potentially Bad Traffic","severity":2,"signature_id":2013028}}
+{"timestamp":"2026-12-31T10:00:02.000000+0000","event_type":"dns","src_ip":"10.0.0.5","dest_ip":"8.8.8.8","src_port":40000,"dest_port":53,"proto":"UDP","dns":{"type":"query","rrname":"malware-c2.tk","rrtype":"A"}}
+{"timestamp":"2026-12-31T10:00:03.000000+0000","event_type":"dns","src_ip":"10.0.0.7","dest_ip":"8.8.8.8","src_port":40001,"dest_port":53,"proto":"UDP","dns":{"query":[{"rrname":"cdn.example.com","rrtype":"A"}]}}
+{"timestamp":"2026-12-31T10:00:04.000000+0000","event_type":"http","src_ip":"10.0.0.9","dest_ip":"185.100.87.1","src_port":51600,"dest_port":80,"proto":"TCP","http":{"hostname":"download-now.xyz","url":"/payload.bin","http_method":"GET","status":200}}
+{"timestamp":"2026-12-31T10:00:05.000000+0000","event_type":"flow","src_ip":"10.0.0.9","dest_ip":"185.100.87.9","src_port":51700,"dest_port":4444,"proto":"TCP"}
+{"timestamp":"2026-12-31T10:00:06.000000+0000","event_type":"alert","src_ip":"10.0.0.9","dest_ip":"185.100.87.9","src_port":51701,"dest_port":6667,"proto":"TCP","alert":{"signature":"ET TROJAN Possible IRC C2","category":"A Network Trojan was detected","severity":1,"signature_id":2008581}}
+{"timestamp":"2026-12-31T10:00:07.000000+0000","event_type":"http","src_ip":"10.0.0.11","dest_ip":"93.184.216.34","src_port":51800,"dest_port":80,"proto":"TCP","http":{"hostname":"www.example.com","url":"/","http_method":"GET","status":200}}
+{"timestamp":"2026-12-31T10:00:08.000000+0000","event_type":"dns","src_ip":"10.0.0.11","dest_ip":"8.8.8.8","src_port":40002,"dest_port":53,"proto":"UDP","dns":{"type":"query","rrname":"exfil.top","rrtype":"TXT"}}
+{"timestamp":"2026-12-31T10:00:09.000000+0000","event_type":"flow","src_ip":"10.0.0.11","dest_ip":"45.9.148.2","src_port":51900,"dest_port":31337,"proto":"TCP"}
+{"this is a deliberately corrupt line to prove the parser is resilient
+{"timestamp":"2026-12-31T10:00:10.000000+0000","event_type":"http","src_ip":"10.0.0.11","dest_ip":"8.8.8.8","src_port":52000,"dest_port":443,"proto":"TCP","http":{"hostname":"safe.example.org","url":"/","http_method":"GET","status":200}}
